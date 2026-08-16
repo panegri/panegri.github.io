@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://panegri.github.io/sitemap.xml
